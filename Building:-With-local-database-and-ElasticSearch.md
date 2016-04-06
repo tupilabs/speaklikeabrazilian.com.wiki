@@ -9,6 +9,17 @@ Then look at the config/database settings, for the sqlite connection and adjust 
 
 It requires you to have a database/database.sqlite file to use as storage (you can just use touch to create an empty file).
 
+Or if you are using MySQL, you can use the following in your .env file.
+
+    DB_LOG=true
+    DB_CONNECTION=mysql_docker
+    DB_HOST=mysql
+    DB_USERNAME=root
+    DB_DATABASE=slbr
+    DB_PASSWORD=passwordUsed
+
+Or you can create a connection in the config/database.php file and reference it as DB_CONNECTION.
+
 ## ElasticSearch
 
 The ElasticSearch default settings should enable you to use the search feature in Speak Like A Brazilian. Look at your .env dot file, and adjust any settings like hostname and port.
