@@ -1,6 +1,8 @@
-### Building
+Speak Like A Brazilian is written in PHP, using the [Laravel](http://laravel.com/) framework. In order to build it you will have to first [fork and clone](https://help.github.com/articles/fork-a-repo) our repository. 
 
-SLBR is built with [Laravel](http://laravel.com/) in PHP. In order to build it you will have to first [fork and clone](https://help.github.com/articles/fork-a-repo) our repository. You will also need the following tools installed:
+    git clone https://github.com/tupilabs/speaklikeabrazilian.com.git
+
+You will also need the following tools installed:
 
 - PHP 5.4+
 - MCrypt extension installed
