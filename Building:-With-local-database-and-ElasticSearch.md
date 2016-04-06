@@ -20,6 +20,10 @@ Or if you are using MySQL, you can use the following in your .env file.
 
 Or you can create a connection in the config/database.php file and reference it as DB_CONNECTION.
 
+It can be convenient to install Aqua Datastudio or sqlite3, so that you can peek at the schema and
+data if necessary. The DB_LOG option enables logging for every query. You probably don't want that
+in production, so turn that on only during development.
+
 ## ElasticSearch
 
 Speak Like A Brazilian uses ElasticSearch for search, and [shift31/laravel-elasticsearch](https://github.com/shift31/laravel-elasticsearch) to interface with the service
