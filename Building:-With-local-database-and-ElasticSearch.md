@@ -22,6 +22,15 @@ Or you can create a connection in the config/database.php file and reference it 
 
 ## ElasticSearch
 
+Speak Like A Brazilian uses ElasticSearch for search, and [shift31/laravel-elasticsearch](https://github.com/shift31/laravel-elasticsearch) to interface with the service
+from Laravel. In your .env file, set the following entries:
+
+* ES_SERVER=localhost:9200
+
+Or if you are using the docker-compose set up
+
+* ES_SERVER=elasticsearch:9200
+
 The ElasticSearch default settings should enable you to use the search feature in Speak Like A Brazilian. Look at your .env dot file, and adjust any settings like hostname and port.
 
 You can recreate the search index with an administrator user.
